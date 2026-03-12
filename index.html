@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drift - A Gravitational Physics Game</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='%2300d4ff' opacity='0.3'/><circle cx='50' cy='50' r='20' fill='%2300d4ff'/></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="game-canvas"></canvas>
+        <div id="ui-overlay">
+            <div id="start-screen" class="screen">
+                <h1>DRIFT</h1>
+                <p>Guide the particle through gravitational fields</p>
+                <button id="start-button">Start</button>
+            </div>
+            <div id="level-intro" class="screen hidden">
+                <h2 id="level-number">Level 1</h2>
+            </div>
+            <div id="hud" class="hidden">
+                <div id="level-display">Level: <span id="current-level">1</span></div>
+                <div id="attempts-display">Attempts: <span id="attempt-count">0</span></div>
+            </div>
+            <div id="level-complete" class="screen hidden">
+                <h2>Level Complete!</h2>
+                <button id="next-level-button">Next Level</button>
+            </div>
+            <div id="game-complete" class="screen hidden">
+                <h2>Game Complete!</h2>
+                <p>Congratulations!</p>
+                <button id="restart-button">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
